@@ -1,7 +1,7 @@
 
-# Windows Driver pack for Xiaomi platforms
+# Windows Driver pack for Remtrik platforms
 
-This repository contains driver binary files for Xiaomi devices.
+This repository contains driver binary files for devices maintained by me.
 All driver binary files form a board support package to provide hardware support for the Windows operating system.
 
 These driver files are not perfect, typos may exist, feel free to file an issue on GitHub in case you found any.
@@ -9,8 +9,8 @@ These driver files are not perfect, typos may exist, feel free to file an issue 
 # Supported Devices
 - POCO X3 Pro
 - POCO X3
-- Xiaomi Mi 9T Pro / Redmi K20 Pro
 - Xiaomi Pad 5
+- LG V50 ThinQ *WIP*
 
 ## Resources
 
@@ -25,7 +25,7 @@ Please see [LICENSE](LICENSE.md)
 For preserving charset encoding, please checkout with using:
 
 ```
-git clone -c core.autocrlf=false https://github.com/Project-Aloha/windows_xiaomi_platforms
+git clone -c core.autocrlf=false https://github.com/remtrik-stuff/windows_remtrik_platforms
 ```
 
 ---

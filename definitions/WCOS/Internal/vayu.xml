@@ -53,8 +53,9 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Vayu\Platform\Services\Cellular\IMSQMI" Name="x3p_IMSQMIDaemon_mbb_ext.inf" ID="x3p_IMSQMIDaemon_mbb_ext"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Vayu\Platform\Services\RCS" Name="x3p_RCSPresSvc_mbb_ext.inf" ID="x3p_RCSPresSvc_mbb_ext"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Vayu\Settings" Name="x3p_DeviceInfo.inf" ID="x3p_DeviceInfo"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Vayu\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
 		    <DriverPackageFile Path="$(mspackageroot)\components\Devices\Vayu\Setup\DesktopSetup" Name="desktopsetup.inf" ID="desktopsetup"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ADCM" Name="qcadcm8150.inf" ID="qcadcm8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ListenSoundModel" Name="QCListenSM_swc8150.inf" ID="QCListenSM_swc8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\Orientation" Name="AudioService8150.inf" ID="AudioService8150"/>

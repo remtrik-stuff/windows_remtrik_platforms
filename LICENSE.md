@@ -3,7 +3,7 @@ Copyright (c) 2017-2024 The DuoWoA authors
 Copyright (c) 2011-2024 Qualcomm Incorporated
 
 This repository contains binary files sourced from Qualcomm Snapdragon 8cx
-laptops/tablets as well as the Xiaomi original android firmware.
+laptops/tablets as well as the Xiaomi and LG original android firmware.
 
 This product incorporates copyrighted material from the DuoWoA authors.
 The license terms for these products are provided below.

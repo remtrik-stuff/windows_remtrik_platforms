@@ -38,9 +38,9 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Subsystems\Sensors" Name="XiaomiPad5_subextscss.inf" ID="XiaomiPad5_subextscss"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Settings\DeviceInfo" Name="XiaomiPad5_DeviceInfo.inf" ID="XiaomiPad5_DeviceInfo"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Settings\Version" Name="phonereleaseversion.inf" ID="phonereleaseversion"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
 		    <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Setup\DesktopSetup" Name="desktopsetup.inf" ID="desktopsetup"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ADCM" Name="qcadcm8150.inf" ID="qcadcm8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\Device" Name="qcauddev8150.inf" ID="qcauddev8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ListenSoundModel" Name="QCListenSM_swc8150.inf" ID="QCListenSM_swc8150"/>

@@ -40,9 +40,9 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Platform\Extensions\Subsystems\Modem" Name="x3n_subextmpss.inf" ID="x3n_subextmpss"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Platform\Extensions\Subsystems\ModemConfig" Name="x3n_mcfg.inf" ID="x3n_mcfg"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Settings" Name="x3n_DeviceInfo.inf" ID="x3n_DeviceInfo"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
 		    <DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Setup\DesktopSetup" Name="desktopsetup.inf" ID="desktopsetup"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Surya\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
+			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7150\Drivers\Audio\ADCM" Name="qcadcm7150.inf" ID="qcadcm7150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7150\Drivers\Audio\ListenSoundModel" Name="QCListenSM_swc7150.inf" ID="QCListenSM_swc7150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7150\Drivers\Audio\Orientation" Name="AudioService7150.inf" ID="AudioService7150"/>
