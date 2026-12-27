@@ -37,6 +37,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Subsystems\Modem" Name="XiaomiPad5_subextmpss.inf" ID="XiaomiPad5_subextmpss"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Subsystems\Sensors" Name="XiaomiPad5_subextscss.inf" ID="XiaomiPad5_subextscss"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Settings\DeviceInfo" Name="XiaomiPad5_DeviceInfo.inf" ID="XiaomiPad5_DeviceInfo"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Settings\Integration" Name="XiaomiPad5_Integration.inf" ID="XiaomiPad5_Integration"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Settings\Version" Name="phonereleaseversion.inf" ID="phonereleaseversion"/>
 		    <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Setup\DesktopSetup" Name="desktopsetup.inf" ID="desktopsetup"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
@@ -59,23 +60,16 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Camera\Platform" Name="qccamplatform8150.inf" ID="qccamplatform8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Camera\RearSensor" Name="qccamrearsensor8150.inf" ID="qccamrearsensor8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Camera\Platform" Name="qccamplatform8150.inf" ID="qccamplatform8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\CCID" Name="qcccidbridge8150.inf" ID="qcccidbridge8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\DataBus" Name="qcdatabus8150.inf" ID="qcdatabus8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\DiagBridge" Name="QCDiagBridge.inf" ID="QCDiagBridge"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\DiagCSI" Name="qcdiagcsi8150.inf" ID="qcdiagcsi8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\DiagRouter" Name="qcdiagrouter8150.inf" ID="qcdiagrouter8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\DPL" Name="qcdplbridge8150.inf" ID="qcdplbridge8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\GSI" Name="qcgsi8150.inf" ID="qcgsi8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\IPCRouter" Name="qcipcrouter8150.inf" ID="qcipcrouter8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\LinkLocal" Name="qclinklocal.wp8150.inf" ID="qclinklocal.wp8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\LteCoexistanceManager" Name="QcLteCoexMgr8150.inf" ID="QcLteCoexMgr8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\MBB_QBI" Name="qcmbb8150.inf" ID="qcmbb8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\MBB" Name="qcmbb.wp8150.inf" ID="qcmbb.wp8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\ModemBridge" Name="qcmbrg8150.inf" ID="qcmbrg8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\RemoteAT" Name="qcremoteat8150.inf" ID="qcremoteat8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\RemoteFS\ReadOnlyFS1FS2" Name="qcremotefs8150.inf" ID="qcremotefs8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\RevRmnet" Name="qcrevrmnet8150.inf" ID="qcrevrmnet8150"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Cellular\RmNetBridge" Name="qcrmnetbridge8150.inf" ID="qcrmnetbridge8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Graphics\QDCM" Name="qdcmlib8150.inf" ID="qdcmlib8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\HALs\Timer" Name="HalExtQCTimer8150.inf" ID="HalExtQCTimer8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\HALs\WatchDog" Name="HalExtQCWdogTimer8150.inf" ID="HalExtQCWdogTimer8150"/>
