@@ -41,6 +41,9 @@
 		    <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Setup\DesktopSetup" Name="desktopsetup.inf" ID="desktopsetup"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Setup\BypassNRO" Name="BypassNRO.inf" ID="BypassNRO"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\OEM\Common\Signature\DesktopSignature" Name="desktopsignature.inf" ID="desktopsignature"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\OEM\QC" Name="qcadb.inf" ID="qcadb"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\OEM\QC" Name="qcfilter.inf" ID="qcfilter"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\OEM\QC" Name="qcserlib.inf" ID="qcserlib"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ADCM" Name="qcadcm8150.inf" ID="qcadcm8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\Device" Name="qcauddev8150.inf" ID="qcauddev8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Audio\ListenSoundModel" Name="QCListenSM_swc8150.inf" ID="QCListenSM_swc8150"/>
