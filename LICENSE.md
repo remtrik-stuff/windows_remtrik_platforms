@@ -1,6 +1,8 @@
-Copyright (c) 2017-2024 The DuoWoA authors
+Copyright (c) 2017-2026 The DuoWoA authors
 
-Copyright (c) 2011-2024 Qualcomm Incorporated
+Copyright (c) 2024-2026 Rostislav Lastochkin
+
+Copyright (c) 2011-2026 Qualcomm Incorporated
 
 This repository contains binary files sourced from Qualcomm Snapdragon 8cx
 laptops/tablets as well as the Xiaomi and LG original android firmware.
@@ -11,9 +13,9 @@ The license terms for these products are provided below.
 ------------DuoWoA authors License Terms Begin Here-------------------
 MIT License
 
-Copyright (c) 2018-2024 WOA Project
-Copyright (c) 2018-2024 The LumiaWoA authors
-Copyright (c) 2018-2024 The DuoWoA authors
+Copyright (c) 2018-2026 WOA Project
+Copyright (c) 2018-2026 The LumiaWoA authors
+Copyright (c) 2018-2026 The DuoWoA authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

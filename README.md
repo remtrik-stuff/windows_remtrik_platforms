@@ -7,18 +7,11 @@ All driver binary files form a board support package to provide hardware support
 These driver files are not perfect, typos may exist, feel free to file an issue on GitHub in case you found any.
 
 # Supported Devices
+- POCOPHONE F1 *WIP*
 - POCO X3 Pro
 - POCO X3
 - Xiaomi Pad 5
 - LG V50 ThinQ *WIP*
-
-## Resources
-
-## Copyright, License, Disclaimers and end user license agreement
-
-**Below notice must be present in all redistributed portions of this software**
-
-Please see [LICENSE](LICENSE.md)
 
 ## Installing manually
 
@@ -28,11 +21,18 @@ For preserving charset encoding, please checkout with using:
 git clone -c core.autocrlf=false https://github.com/remtrik-stuff/windows_remtrik_platforms
 ```
 
+## Copyright, License, Disclaimers and end user license agreement
+
+**Below notice must be present in all redistributed portions of this software**
+
+Please see [LICENSE](LICENSE.md)
+
 ---
 
-_**© 2020-2024 The Duo WOA Authors**_
+_**© 2020-2026 The Duo WOA Authors**_
+_**© 2024-2026 Rostislav Lastochkin**_
 
-_Snapdragon is a registered trademark of Qualcomm Incorporated. Microsoft, the Microsoft Corporate Logo, Windows, Surface, Surface Duo, Windows Hello, Continuum, Hyper-V, and DirectX are registered trademarks of Microsoft Corporation in the United States. Android is a registered trademark of Google LLC. Miracast is a registered trademark of the Wi-Fi Alliance. Other binaries may be copyright Qualcomm Incorporated and Xiaomi Inc._
+_Snapdragon is a registered trademark of Qualcomm Incorporated. Microsoft, the Microsoft Corporate Logo, Windows, Surface, Surface Duo, Windows Hello, Continuum, Hyper-V, and DirectX are registered trademarks of Microsoft Corporation in the United States. Android is a registered trademark of Google LLC. Miracast is a registered trademark of the Wi-Fi Alliance. Other binaries may be copyright Qualcomm Incorporated, Xiaomi Inc. and LG Electronics._
 
 _**Limited emergency calling**_
 
