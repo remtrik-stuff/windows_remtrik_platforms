@@ -22,7 +22,6 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\PMIC\ExternalIC" Name="XiaomiPad5_pmiceic.inf" ID="XiaomiPad5_pmiceic"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\SPI" Name="XiaomiPad5_spi.inf" ID="XiaomiPad5_spi"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\TrEE" Name="XiaomiPad5_tree.inf" ID="XiaomiPad5_tree"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\UART" Name="XiaomiPad5_uart.inf" ID="XiaomiPad5_uart"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\WLAN" Name="XiaomiPad5_wlan.inf" ID="XiaomiPad5_wlan"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\ACDB" Name="XiaomiPad5_acsp.inf" ID="XiaomiPad5_acsp"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\AudMiniport" Name="XiaomiPad5_audminiext.inf" ID="XiaomiPad5_audminiext"/>
@@ -101,6 +100,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\SOC\System\CacheController" Name="qcsyscache8150.inf" ID="qcsyscache8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\SOC\System\SCM" Name="qcscm8150.inf" ID="qcscm8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\SOC\Transports" Name="QcTftpKmdf.inf" ID="QcTftpKmdf"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\SOC\UART" Name="qcuart8150.inf" ID="qcuart8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\SOC\VoltageCurrentMonitoring" Name="qcadc8150.inf" ID="qcadc8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Subsystems\CombinedSubsystem" Name="qcsubsys8150.inf" ID="qcsubsys8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Drivers\Subsystems\ConnectionSecurity" Name="qcconnectionsecurity8150.inf" ID="qcconnectionsecurity8150"/>
