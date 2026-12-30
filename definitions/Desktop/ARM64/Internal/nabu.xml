@@ -13,7 +13,9 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Keyboard" Name="XiaomiPad5_NanosicFilter.inf" ID="XiaomiPad5_NanosicFilter"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Touch" Name="XiaomiPad5_nt36xxx.inf" ID="XiaomiPad5_nt36xxx"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Extensions\Storage" Name="XiaomiSfuKLUDG4UHDCB0E1ExtnPackage.inf" ID="XiaomiSfuKLUDG4UHDCB0E1ExtnPackage"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Extensions\Storage" Name="XiaomiSfuSDINFDK4ExtnPackage.inf" ID="XiaomiSfuSDINFDK4ExtnPackage"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Firmware\Storage" Name="XiaomiSfuKLUDG4UHDCB0E1FwPackage.inf" ID="XiaomiSfuKLUDG4UHDCB0E1FwPackage"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Firmware\Storage" Name="XiaomiSfuSDINFDK4FwPackage.inf" ID="XiaomiSfuSDINFDK4FwPackage"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\Audio\AudMiniport" Name="XiaomiPad5_audmini.inf" ID="XiaomiPad5_audmini"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\Battery" Name="XiaomiPad5_battminiclass.inf" ID="XiaomiPad5_battminiclass"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\Bluetooth\BTFMUART" Name="XiaomiPad5_btfmuart.inf" ID="XiaomiPad5_btfmuart"/>
